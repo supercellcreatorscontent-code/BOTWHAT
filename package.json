@@ -1,0 +1,15 @@
+{
+  "name": "botwhat",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.25.0",
+    "qrcode-terminal": "^0.12.0",
+    "axios": "^1.6.7",
+    "dotenv": "^16.0.3",
+    "puppeteer": "^22.0.0"
+  }
+}
